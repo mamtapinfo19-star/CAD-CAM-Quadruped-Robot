@@ -50,12 +50,14 @@ The program generates hip and knee joint-angle profiles and saves the calculated
 
 ## Project Files
 
+## Project Files
+
 - `01_CAD_Parts` – CAD component models.
 - `02_CAD_Assembly` – Robot assembly files.
 - `03_Simulation` – Simulation-related files, where uploaded.
 - `04_Screenshots` – Project screenshots.
 - `05_Python_Gait` – Python gait program and generated outputs.
-- 06_Project_Report - Overview of the quadruped robot in project formulation.
+- `06_Project_Report` – Complete project report and documentation files.
 - `Robot_Design_Specifications.txt` – Robot dimensions and design details.
 
 ## Project Report
