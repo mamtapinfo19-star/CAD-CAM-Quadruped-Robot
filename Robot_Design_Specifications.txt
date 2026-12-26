@@ -1,0 +1,18 @@
+List down these dimensions:
+Component	          Dimension
+Body length	           300 mm
+Body width	           180 mm
+Body height	           80 mm
+Upper leg length	   120 mm
+Lower leg length	   140 mm
+Upper leg thickness	   20 mm
+Lower leg thickness	   18 mm
+Foot diameter	           35 mm
+Foot height	           15 mm
+
+We will use the center of the body as our reference point (origin).
+Leg	            X coordinate	Y coordinate
+Front Left (FL)	       +110 mm	           +65 mm
+Front Right (FR)       +110 mm	           -65 mm
+Rear Left (RL)	       -110 mm	           +65 mm
+Rear Right (RR)	       -110 mm	           -65 mm
